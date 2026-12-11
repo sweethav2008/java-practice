@@ -8,11 +8,13 @@ class newmethod{
          System.out.println(a);
 
          scan.nextLine();
-         
+
 
 //String
          String name=scan.nextLine();
 
          System.out.println(name);
+
+         scan.close();
     }
 }
