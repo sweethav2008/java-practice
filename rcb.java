@@ -1,8 +1,8 @@
 class rcb{
     public static void main(String[]agrs){
-        String RCB = "Win";
+        String RCB = "LOSE";
 
-        if (RCB.equals("Win"));
+        if (RCB.equals("Win"))
         {
             System.out.print("WON");
         }
