@@ -13,5 +13,7 @@ class arraytotal{
     score[4]=scan.nextInt();
 
     System.out.print(score[0]+score[1]+score[2]+score[3]+score[4]);
+
+    scan.close();
 }
 }
